@@ -776,7 +776,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "4 years and older",
-    "remaining_spots": "3",
+    "remaining_spots": "1",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35997/group/485894",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -800,7 +800,7 @@
     "schedule": "Saturday 9:45 AM to 10:35 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "7 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35997/group/485895",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -992,7 +992,7 @@
     "schedule": "Saturday 9:00 AM to 9:50 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "5",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36387/group/459226",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1064,7 +1064,7 @@
     "schedule": "Sunday 9:45 AM to 10:35 AM",
     "duration": "from January 24, 2027 to March 28, 2027",
     "age": "4 years and older",
-    "remaining_spots": "2",
+    "remaining_spots": "1",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30439/group/459224",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1282,18 +1282,18 @@
     "age": "2 years and older",
     "remaining_spots": "5+",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36626/group/498580",
-    "location_name": "",
+    "location_name": "Centre sportif de la CDJ - Vaudreuil-Dorion - Salle Multi-fonctionnelle",
     "address": {
-      "street": "",
-      "city": "",
-      "region": "",
-      "postal_code": ""
+      "street": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC",
+      "city": "Vaudreuil-Dorion",
+      "region": "QC",
+      "postal_code": "J7V 6B1"
     },
     "season": "winter",
-    "full_address": "",
+    "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13165",
-    "latitude": null,
-    "longitude": null
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | MULTISPORT | 2 - 4 ans | Samedi 10h20",
