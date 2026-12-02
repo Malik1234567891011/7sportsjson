@@ -224,7 +224,7 @@
     "schedule": "Sunday 10:00 AM to 10:55 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "4",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35967/group/459205",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
@@ -296,7 +296,7 @@
     "schedule": "Sunday 9:50 AM to 10:40 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "4 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30345/group/459233",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
@@ -452,8 +452,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | MULTISPORT | 4 - 6 ans | Dimanche 10h50",
@@ -476,8 +476,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 2 - 4 ans | Dimanche 10h00",
@@ -500,8 +500,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 4 - 6 ans | Dimanche 10h50",
@@ -512,7 +512,7 @@
     "schedule": "Sunday 10:50 AM to 11:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "4 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36419/group/496203",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -524,8 +524,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 6 - 9 ans | Dimanche 10h50",
@@ -548,8 +548,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | NDIP | DÉCOUVERTE | 16 - 26 mois | Dimanche 8h45",
@@ -824,7 +824,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "2 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30200/group/485889",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -920,7 +920,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30199/group/459208",
     "location_name": "Destination Hockey - Saint-Hubert - Surface de Dek Hockey",
     "address": {
@@ -1064,7 +1064,7 @@
     "schedule": "Sunday 9:45 AM to 10:35 AM",
     "duration": "from January 24, 2027 to March 28, 2027",
     "age": "4 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30439/group/459224",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1136,7 +1136,7 @@
     "schedule": "Saturday 9:40 AM to 10:30 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "4",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/459203",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1436,8 +1436,8 @@
     "season": "winter",
     "full_address": "297 rue Alice, Gatineau, QC, J8P3M6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13078",
-    "latitude": 45.488383,
-    "longitude": -75.6453529
+    "latitude": 45.4882145,
+    "longitude": -75.6453704
   },
   {
     "title": "HIVER | GATINEAU | MULTISPORT | 6 - 9 ans | Mercredi 18h15",
@@ -1460,8 +1460,8 @@
     "season": "winter",
     "full_address": "297 rue Alice, Gatineau, QC, J8P3M6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13078",
-    "latitude": 45.488383,
-    "longitude": -75.6453529
+    "latitude": 45.4882145,
+    "longitude": -75.6453704
   },
   {
     "title": "HIVER | GATINEAU | SOCCER | 4 - 6 ANS | Mardi 17h45",
@@ -1496,7 +1496,7 @@
     "schedule": "Tuesday 6:40 PM to 7:30 PM",
     "duration": "from January 12, 2027 to March 9, 2027",
     "age": "7 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "5",
     "link": "https://www.qidigo.com/u/7SPORTSO/activity/30486/group/488273",
     "location_name": "École de Touraine - Gatineau - Gymnase",
     "address": {
