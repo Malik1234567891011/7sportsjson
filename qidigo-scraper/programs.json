@@ -1,5 +1,101 @@
 [
   {
+    "title": "HIVER | BOUCHERVILLE | DÉCOUVERTE | Dimanche 9h35",
+    "city": "Boucherville",
+    "sport": "DÉCOUVERTE",
+    "age_range": "Dimanche 9h35",
+    "price": "$89.00",
+    "schedule": "Sunday 9:00 AM to 9:30 AM",
+    "duration": "from January 17, 2027 to March 28, 2027",
+    "age": "2 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36862/group/502887",
+    "location_name": "Paroisse St-Sébastien - Salle multifonctionnelle",
+    "address": {
+      "street": "780 Rue Pierre-Viger",
+      "city": "Boucherville",
+      "region": "QC",
+      "postal_code": "J4B 3V4"
+    },
+    "season": "winter",
+    "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13187",
+    "latitude": 45.6229942,
+    "longitude": -73.4517149
+  },
+  {
+    "title": "HIVER | BOUCHERVILLE | MULTISPORTS | 2 - 4 ans | Dimanche 9h35",
+    "city": "Boucherville",
+    "sport": "MULTISPORTS",
+    "age_range": "2 - 4",
+    "price": "$145.00",
+    "schedule": "Sunday 9:35 AM to 10:05 AM",
+    "duration": "from January 17, 2027 to March 28, 2027",
+    "age": "2 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36831/group/502662",
+    "location_name": "Paroisse St-Sébastien - Salle multifonctionnelle",
+    "address": {
+      "street": "780 Rue Pierre-Viger",
+      "city": "Boucherville",
+      "region": "QC",
+      "postal_code": "J4B 3V4"
+    },
+    "season": "winter",
+    "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
+    "trial_link": "",
+    "latitude": 45.6229942,
+    "longitude": -73.4517149
+  },
+  {
+    "title": "HIVER | BOUCHERVILLE | MULTISPORTS | 4 - 6 ans | Dimanche 10h10",
+    "city": "Boucherville",
+    "sport": "MULTISPORTS",
+    "age_range": "4 - 6",
+    "price": "$145.00",
+    "schedule": "Sunday 10:10 AM to 11:00 AM",
+    "duration": "from January 17, 2027 to March 28, 2027",
+    "age": "4 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36831/group/502663",
+    "location_name": "Paroisse St-Sébastien - Salle multifonctionnelle",
+    "address": {
+      "street": "780 Rue Pierre-Viger",
+      "city": "Boucherville",
+      "region": "QC",
+      "postal_code": "J4B 3V4"
+    },
+    "season": "winter",
+    "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
+    "trial_link": "",
+    "latitude": 45.6229942,
+    "longitude": -73.4517149
+  },
+  {
+    "title": "HIVER | BOUCHERVILLE | MULTISPORTS | 6 - 9 ans | Dimanche",
+    "city": "Boucherville",
+    "sport": "MULTISPORTS",
+    "age_range": "6 - 9",
+    "price": "$145.00",
+    "schedule": "Sunday 11:05 AM to 11:55 AM",
+    "duration": "from January 17, 2027 to March 28, 2027",
+    "age": "6 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36831/group/502664",
+    "location_name": "Paroisse St-Sébastien - Salle multifonctionnelle",
+    "address": {
+      "street": "780 Rue Pierre-Viger",
+      "city": "Boucherville",
+      "region": "QC",
+      "postal_code": "J4B 3V4"
+    },
+    "season": "winter",
+    "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
+    "trial_link": "",
+    "latitude": 45.6229942,
+    "longitude": -73.4517149
+  },
+  {
     "title": "HIVER | CHAMBLY | MULTISPORTS | 2 - 4 ans | Samedi 9h35",
     "city": "Chambly",
     "sport": "MULTISPORTS",
@@ -72,10 +168,10 @@
     "longitude": -73.2936944
   },
   {
-    "title": "HIVER | CHÂTEAUGUAY | DÉCOUVERTE | 16 - 28 MOIS | Dimanche 8h30",
+    "title": "HIVER | CHÂTEAUGUAY | DÉCOUVERTE | 16 - 26 MOIS | Dimanche 8h30",
     "city": "Châteauguay",
     "sport": "DÉCOUVERTE",
-    "age_range": "16 - 28 MOIS",
+    "age_range": "16 - 26 MOIS",
     "price": "$76.00",
     "schedule": "Sunday 8:30 AM to 9:00 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
@@ -92,8 +188,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13069",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 4 - 6 ans | Dimanche 9h00",
@@ -116,8 +212,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 7 - 10 ans | Dimanche 9h50",
@@ -140,8 +236,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 2 - 4 ans | Dimanche 9h35",
@@ -164,8 +260,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR2 | 2 - 4 ans | Dimanche 10h20",
@@ -188,8 +284,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 4 - 6 ans | Dimanche 9h05",
@@ -212,8 +308,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR2 | 4 - 6 ans | Dimanche 10h00",
@@ -224,7 +320,7 @@
     "schedule": "Sunday 10:00 AM to 10:55 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "4 years and older",
-    "remaining_spots": "3",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35967/group/459205",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
@@ -236,8 +332,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 7 - 10 ans | Dimanche 8h40",
@@ -260,8 +356,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 2 - 4 ans | Dimanche 9h00",
@@ -284,8 +380,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 4 - 6 ans | Dimanche 9h50",
@@ -308,8 +404,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 7 - 10 ans | Dimanche 11h05",
@@ -320,7 +416,7 @@
     "schedule": "Sunday 11:05 AM to 11:55 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "7 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30345/group/459216",
     "location_name": "Sportplex - Châteauguay - Gymnase complet",
     "address": {
@@ -332,8 +428,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464547,
-    "longitude": -73.7691959
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
   },
   {
     "title": "HIVER | COTEAU-DU-LAC | MULTISPORT | 2 - 4 ans | Samedi 9h00",
@@ -440,7 +536,7 @@
     "schedule": "Sunday 10:00 AM to 10:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "2 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30091/group/496208",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -536,7 +632,7 @@
     "schedule": "Sunday 10:50 AM to 11:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "6 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "5",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36419/group/496206",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -644,8 +740,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.505319,
-    "longitude": -73.6802293
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 4 - 6 ans | Dimanche 9h45",
@@ -656,7 +752,7 @@
     "schedule": "Sunday 9:45 AM to 10:35 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "5",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30203/group/488269",
     "location_name": "Collège Beaubois - Pierrefonds - Gymnase",
     "address": {
@@ -668,8 +764,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.505319,
-    "longitude": -73.6802293
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 7 - 10 ans | Dimanche 10h40",
@@ -680,7 +776,7 @@
     "schedule": "Sunday 10:40 AM to 11:30 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "7 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30203/group/488270",
     "location_name": "Collège Beaubois - Pierrefonds - Gymnase",
     "address": {
@@ -692,8 +788,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.505319,
-    "longitude": -73.6802293
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | SAINTE-CATHERINE | MULTISPORT | 2 - 4 ans | Dimanche 9h00",
@@ -788,8 +884,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13075",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINTE-JULIE | HOCKEY BALLE | 7 - 10 ans | Samedi 9h45",
@@ -800,7 +896,7 @@
     "schedule": "Saturday 9:45 AM to 10:35 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "7 years and older",
-    "remaining_spots": "2",
+    "remaining_spots": "1",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35997/group/485895",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -812,8 +908,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13075",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINTE-JULIE | MULTISPORTS | 2 - 4 ans | Samedi 9h00",
@@ -836,8 +932,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13073",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINTE-JULIE | MULTISPORTS | 4 - 6 ans | Samedi 9h45",
@@ -860,8 +956,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13073",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINTE-JULIE | MULTISPORTS | 7 - 10 ans | Samedi 10h40",
@@ -884,8 +980,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13073",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINTE-JULIE | SOCCER | 2 - 4 ans | Samedi 10h40",
@@ -896,7 +992,7 @@
     "schedule": "Saturday 10:40 AM to 11:20 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "2 years and older",
-    "remaining_spots": "2",
+    "remaining_spots": "1",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35996/group/485892",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -908,8 +1004,8 @@
     "season": "winter",
     "full_address": "27 Rue du Plateau, Sainte-Julie, QC, J3E 2X9",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13074",
-    "latitude": 45.5647237,
-    "longitude": -73.328625
+    "latitude": 45.5647147,
+    "longitude": -73.3288913
   },
   {
     "title": "HIVER | SAINT-HUBERT | MULTISPORT | 2 - 4 ans | Samedi 9h00",
@@ -992,7 +1088,7 @@
     "schedule": "Saturday 9:00 AM to 9:50 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36387/group/459226",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1112,7 +1208,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
-    "remaining_spots": "3",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/459193",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1136,7 +1232,7 @@
     "schedule": "Saturday 9:40 AM to 10:30 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
-    "remaining_spots": "3",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/459203",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1232,7 +1328,7 @@
     "schedule": "Saturday 10:45 AM to 11:35 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36386/group/495254",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1252,7 +1348,7 @@
     "city": "Vaudreuil-Dorion",
     "sport": "DÉCOUVERTE",
     "age_range": "16 - 28 MOIS",
-    "price": "$72.50",
+    "price": "$89.00",
     "schedule": "Saturday 9:00 AM to 9:30 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "16 months and older",
@@ -1268,15 +1364,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13165",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | MULTISPORT | 2 - 4 ans | Samedi 9h35",
     "city": "Vaudreuil-Dorion",
     "sport": "MULTISPORT",
     "age_range": "2 - 4",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Saturday 9:35 AM to 10:15 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
@@ -1292,15 +1388,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13165",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | MULTISPORT | 2 - 4 ans | Samedi 10h20",
     "city": "Vaudreuil-Dorion",
     "sport": "MULTISPORT",
     "age_range": "2 - 4",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Saturday 10:20 AM to 11:00 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
@@ -1316,15 +1412,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13165",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | MULTISPORT | 4 - 6 ans | Samedi 11h00",
     "city": "Vaudreuil-Dorion",
     "sport": "MULTISPORT",
     "age_range": "4 - 6",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Saturday 11:00 AM to 11:50 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
@@ -1340,15 +1436,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13165",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | SOCCER | 2 - 4 ans | Dimanche 9h00",
     "city": "Vaudreuil-Dorion",
     "sport": "SOCCER",
     "age_range": "2 - 4",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Sunday 9:00 AM to 9:40 AM",
     "duration": "from March 7, 2027 to May 16, 2027",
     "age": "2 years and older",
@@ -1364,15 +1460,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13166",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | SOCCER | 4 - 6 ans | Dimanche 9h45",
     "city": "Vaudreuil-Dorion",
     "sport": "SOCCER",
     "age_range": "4 - 6",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Sunday 9:45 AM to 10:35 AM",
     "duration": "from March 7, 2027 to May 16, 2027",
     "age": "4 years and older",
@@ -1388,15 +1484,15 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13166",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | VAUDREUIL-DORION | SOCCER | 7 - 10 ans | Dimanche 10h40",
     "city": "Vaudreuil-Dorion",
     "sport": "SOCCER",
     "age_range": "7 - 10",
-    "price": "$129.00",
+    "price": "$145.00",
     "schedule": "Sunday 10:40 AM to 11:30 AM",
     "duration": "from March 7, 2027 to May 16, 2027",
     "age": "7 years and older",
@@ -1412,8 +1508,8 @@
     "season": "winter",
     "full_address": "400 Av. Saint-Charles, Vaudreuil-Dorion, QC, Vaudreuil-Dorion, QC, J7V 6B1",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13166",
-    "latitude": 45.3936372,
-    "longitude": -74.0280689
+    "latitude": 45.393806,
+    "longitude": -74.0306023
   },
   {
     "title": "HIVER | GATINEAU | MULTISPORT | 2 - 5 ans | Mercredi 17h30",
