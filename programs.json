@@ -43,7 +43,7 @@
     },
     "season": "winter",
     "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
-    "trial_link": "",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13188",
     "latitude": 45.6229942,
     "longitude": -73.4517149
   },
@@ -67,7 +67,7 @@
     },
     "season": "winter",
     "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
-    "trial_link": "",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13188",
     "latitude": 45.6229942,
     "longitude": -73.4517149
   },
@@ -91,7 +91,7 @@
     },
     "season": "winter",
     "full_address": "780 Rue Pierre-Viger, Boucherville, QC, J4B 3V4",
-    "trial_link": "",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13188",
     "latitude": 45.6229942,
     "longitude": -73.4517149
   },
@@ -128,7 +128,7 @@
     "schedule": "Saturday 9:25 AM to 10:05 AM",
     "duration": "from January 16, 2027 to March 20, 2027",
     "age": "2 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "5+",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/34773/group/466489",
     "location_name": "Salle Randell Hall - Chambly - Salle communautaire",
     "address": {
@@ -200,7 +200,7 @@
     "schedule": "Sunday 8:30 AM to 9:00 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "16 months and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "5",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35966/group/459187",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
@@ -226,6 +226,30 @@
     "age": "4 years and older",
     "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35968/group/459230",
+    "location_name": "Sportplex - Châteauguay - Gymnase",
+    "address": {
+      "street": "195 boulevard Brisebois",
+      "city": "Châteauguay",
+      "region": "QC",
+      "postal_code": "J6K 0H5"
+    },
+    "season": "winter",
+    "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
+  },
+  {
+    "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 4 - 6 ans | Dimanche 10h50",
+    "city": "Châteauguay",
+    "sport": "HOCKEY GR1",
+    "age_range": "4 - 6",
+    "price": "$152.00",
+    "schedule": "Sunday 10:50 AM to 11:35 AM",
+    "duration": "from January 17, 2027 to March 14, 2027",
+    "age": "4 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35968/group/505744",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
       "street": "195 boulevard Brisebois",
@@ -320,7 +344,7 @@
     "schedule": "Sunday 9:05 AM to 9:55 AM",
     "duration": "from January 17, 2027 to March 14, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "4",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/35967/group/459219",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
@@ -418,6 +442,30 @@
     "age": "4 years and older",
     "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30345/group/459233",
+    "location_name": "Sportplex - Châteauguay - Gymnase",
+    "address": {
+      "street": "195 boulevard Brisebois",
+      "city": "Châteauguay",
+      "region": "QC",
+      "postal_code": "J6K 0H5"
+    },
+    "season": "winter",
+    "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
+    "latitude": 45.3464363,
+    "longitude": -73.7692373
+  },
+  {
+    "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 4 - 6 ans | Dimanche 10h50",
+    "city": "Châteauguay",
+    "sport": "SOCCER GR1",
+    "age_range": "4 - 6",
+    "price": "$152.00",
+    "schedule": "Sunday 10:50 AM to 11:40 AM",
+    "duration": "from January 17, 2027 to March 14, 2027",
+    "age": "4 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30345/group/505743",
     "location_name": "Sportplex - Châteauguay - Gymnase",
     "address": {
       "street": "195 boulevard Brisebois",
@@ -560,7 +608,7 @@
     "schedule": "Sunday 10:00 AM to 10:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "2 years and older",
-    "remaining_spots": "complete",
+    "remaining_spots": "1",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30091/group/496208",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -572,8 +620,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5127871,
-    "longitude": -73.5069739
+    "latitude": 45.5121633,
+    "longitude": -73.5053727
   },
   {
     "title": "HIVER | LONGUEUIL | MULTISPORT | 4 - 6 ans | Dimanche 10h50",
@@ -584,7 +632,7 @@
     "schedule": "Sunday 10:50 AM to 11:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "4 years and older",
-    "remaining_spots": "5+",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30091/group/496209",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -596,8 +644,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5127871,
-    "longitude": -73.5069739
+    "latitude": 45.5121633,
+    "longitude": -73.5053727
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 2 - 4 ans | Dimanche 10h00",
@@ -620,8 +668,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5127871,
-    "longitude": -73.5069739
+    "latitude": 45.5121633,
+    "longitude": -73.5053727
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 4 - 6 ans | Dimanche 10h50",
@@ -644,8 +692,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5127871,
-    "longitude": -73.5069739
+    "latitude": 45.5121633,
+    "longitude": -73.5053727
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 6 - 9 ans | Dimanche 10h50",
@@ -656,7 +704,7 @@
     "schedule": "Sunday 10:50 AM to 11:40 AM",
     "duration": "from January 17, 2027 to April 4, 2027",
     "age": "6 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "5+",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36419/group/496206",
     "location_name": "Collège Charles-Lemoyne - Longueuil - Gymnase",
     "address": {
@@ -668,8 +716,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5127871,
-    "longitude": -73.5069739
+    "latitude": 45.5121633,
+    "longitude": -73.5053727
   },
   {
     "title": "HIVER | NDIP | DÉCOUVERTE | 16 - 26 mois | Dimanche 8h45",
@@ -764,8 +812,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5066926,
-    "longitude": -73.6784836
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 4 - 6 ans | Dimanche 9h45",
@@ -788,8 +836,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5066926,
-    "longitude": -73.6784836
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 7 - 10 ans | Dimanche 10h40",
@@ -812,8 +860,32 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5066926,
-    "longitude": -73.6784836
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
+  },
+  {
+    "title": "HIVER | PIERREFONDS | SOCCER | 7 - 10 ans | Dimanche 8h50",
+    "city": "Montréal",
+    "sport": "SOCCER",
+    "age_range": "7 - 10",
+    "price": "$152.00",
+    "schedule": "Sunday 8:50 AM to 9:40 AM",
+    "duration": "from January 17, 2027 to April 4, 2027",
+    "age": "7 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30203/group/505745",
+    "location_name": "Collège Beaubois - Pierrefonds - Gymnase",
+    "address": {
+      "street": "4901 rue du Collège",
+      "city": "Montréal",
+      "region": "QC",
+      "postal_code": "H8Y 3T4"
+    },
+    "season": "winter",
+    "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
+    "latitude": 45.5016205,
+    "longitude": -73.6849032
   },
   {
     "title": "HIVER | SAINTE-CATHERINE | MULTISPORT | 2 - 4 ans | Dimanche 9h00",
@@ -824,7 +896,7 @@
     "schedule": "Sunday 9:00 AM to 9:40 AM",
     "duration": "from January 10, 2027 to March 28, 2027",
     "age": "2 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30206/group/496216",
     "location_name": "Collège Charles-Lemoyne - Sainte-Catherine - Gymnase",
     "address": {
@@ -944,7 +1016,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 30, 2027 to March 27, 2027",
     "age": "2 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30200/group/485889",
     "location_name": "École du Grand-Chêne - Sainte-Julie - Gymnase",
     "address": {
@@ -1040,7 +1112,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
-    "remaining_spots": "complete",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30199/group/459208",
     "location_name": "Destination Hockey - Saint-Hubert - Surface de Dek Hockey",
     "address": {
@@ -1160,7 +1232,7 @@
     "schedule": "Sunday 9:00 AM to 9:40 AM",
     "duration": "from January 24, 2027 to March 28, 2027",
     "age": "2 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "3",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/30439/group/459197",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1232,7 +1304,7 @@
     "schedule": "Saturday 9:00 AM to 9:40 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "2 years and older",
-    "remaining_spots": "1",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/459193",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
@@ -1248,16 +1320,40 @@
     "longitude": -73.2533401
   },
   {
-    "title": "HIVER | SAINT-JEAN-SUR-RICHELIEU | MULTISPORT | 4 - 6 ans | Samedi 9h40",
+    "title": "HIVER | SAINT-JEAN-SUR-RICHELIEU | MULTISPORT | 4 - 6 ans | Samedi 9h50",
     "city": "Saint-Jean-Sur-Richelieu",
     "sport": "MULTISPORT",
     "age_range": "4 - 6",
     "price": "$152.00",
-    "schedule": "Saturday 9:40 AM to 10:30 AM",
+    "schedule": "Saturday 9:50 AM to 10:40 AM",
     "duration": "from January 23, 2027 to March 20, 2027",
     "age": "4 years and older",
     "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/459203",
+    "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
+    "address": {
+      "street": "15 rue Jacques-Cartier N",
+      "city": "Saint-Jean-sur-Richelieu",
+      "region": "QC",
+      "postal_code": "J3B 8R8"
+    },
+    "season": "winter",
+    "full_address": "15 rue Jacques-Cartier N, Saint-Jean-sur-Richelieu, QC, J3B 8R8",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13116",
+    "latitude": 45.3056879,
+    "longitude": -73.2533401
+  },
+  {
+    "title": "HIVER | SAINT-JEAN-SUR-RICHELIEU | MULTISPORT | 4 - 6 ans | Samedi 10h45",
+    "city": "Saint-Jean-Sur-Richelieu",
+    "sport": "MULTISPORT",
+    "age_range": "4 - 6",
+    "price": "$152.00",
+    "schedule": "Saturday 10:45 AM to 11:35 AM",
+    "duration": "from January 23, 2027 to March 20, 2027",
+    "age": "4 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36385/group/505746",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
       "street": "15 rue Jacques-Cartier N",
@@ -1306,6 +1402,30 @@
     "age": "4 years and older",
     "remaining_spots": "complete",
     "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36388/group/459198",
+    "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
+    "address": {
+      "street": "15 rue Jacques-Cartier N",
+      "city": "Saint-Jean-sur-Richelieu",
+      "region": "QC",
+      "postal_code": "J3B 8R8"
+    },
+    "season": "winter",
+    "full_address": "15 rue Jacques-Cartier N, Saint-Jean-sur-Richelieu, QC, J3B 8R8",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13119",
+    "latitude": 45.3056879,
+    "longitude": -73.2533401
+  },
+  {
+    "title": "HIVER | SAINT-JEAN-SUR-RICHELIEU | SOCCER | 4 - 6 ans | Dimanche 10h40",
+    "city": "Saint-Jean-Sur-Richelieu",
+    "sport": "SOCCER",
+    "age_range": "4 - 6",
+    "price": "$152.00",
+    "schedule": "Sunday 10:40 AM to 11:30 AM",
+    "duration": "from January 24, 2027 to March 28, 2027",
+    "age": "4 years and older",
+    "remaining_spots": "5+",
+    "link": "https://www.qidigo.com/u/7SPORTSMM/activity/36388/group/505747",
     "location_name": "Collège Militaire - Saint-Jean-sur-Richelieu - Gymnase",
     "address": {
       "street": "15 rue Jacques-Cartier N",
