@@ -1,9 +1,9 @@
 [
   {
-    "title": "HIVER | BOUCHERVILLE | DÉCOUVERTE | Dimanche 9h35",
+    "title": "HIVER | BOUCHERVILLE | DÉCOUVERTE | Dimanche 9h00",
     "city": "Boucherville",
     "sport": "DÉCOUVERTE",
-    "age_range": "Dimanche 9h35",
+    "age_range": "Dimanche 9h00",
     "price": "$89.00",
     "schedule": "Sunday 9:00 AM to 9:30 AM",
     "duration": "from January 17, 2027 to March 28, 2027",
@@ -115,7 +115,7 @@
     },
     "season": "winter",
     "full_address": "2000 rue Bourgogne, Chambly, QC, J3L1Z4",
-    "trial_link": "",
+    "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13204",
     "latitude": 45.4483467,
     "longitude": -73.2936944
   },
@@ -212,8 +212,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13069",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 4 - 6 ans | Dimanche 9h00",
@@ -236,8 +236,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 4 - 6 ans | Dimanche 10h50",
@@ -260,8 +260,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | HOCKEY GR1 | 7 - 10 ans | Dimanche 9h50",
@@ -284,8 +284,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13068",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 2 - 4 ans | Dimanche 9h35",
@@ -308,8 +308,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR2 | 2 - 4 ans | Dimanche 10h20",
@@ -332,8 +332,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 4 - 6 ans | Dimanche 9h05",
@@ -356,8 +356,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR2 | 4 - 6 ans | Dimanche 10h00",
@@ -380,8 +380,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | MULTISPORTS GR1 | 7 - 10 ans | Dimanche 8h40",
@@ -404,8 +404,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13067",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 2 - 4 ans | Dimanche 9h00",
@@ -428,8 +428,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 4 - 6 ans | Dimanche 9h50",
@@ -452,8 +452,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 4 - 6 ans | Dimanche 10h50",
@@ -476,8 +476,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | CHÂTEAUGUAY | SOCCER GR1 | 7 - 10 ans | Dimanche 11h05",
@@ -500,8 +500,8 @@
     "season": "winter",
     "full_address": "195 boulevard Brisebois, Châteauguay, QC, J6K 0H5",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13066",
-    "latitude": 45.3464363,
-    "longitude": -73.7692373
+    "latitude": 45.3464547,
+    "longitude": -73.7691959
   },
   {
     "title": "HIVER | COTEAU-DU-LAC | MULTISPORT | 2 - 4 ans | Samedi 9h00",
@@ -620,8 +620,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | MULTISPORT | 4 - 6 ans | Dimanche 10h50",
@@ -644,8 +644,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13124",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 2 - 4 ans | Dimanche 10h00",
@@ -668,8 +668,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 4 - 6 ans | Dimanche 10h50",
@@ -692,8 +692,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | LONGUEUIL | SOCCER | 6 - 9 ans | Dimanche 10h50",
@@ -716,8 +716,8 @@
     "season": "winter",
     "full_address": "901 chemin Tiffin, Longueuil, QC, J4P 3G6",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13125",
-    "latitude": 45.5121633,
-    "longitude": -73.5053727
+    "latitude": 45.5127871,
+    "longitude": -73.5069739
   },
   {
     "title": "HIVER | NDIP | DÉCOUVERTE | 16 - 26 mois | Dimanche 8h45",
@@ -812,8 +812,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5102153,
-    "longitude": -73.6740159
+    "latitude": 45.5083806,
+    "longitude": -73.6763417
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 4 - 6 ans | Dimanche 9h45",
@@ -836,8 +836,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5102153,
-    "longitude": -73.6740159
+    "latitude": 45.5083806,
+    "longitude": -73.6763417
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 7 - 10 ans | Dimanche 10h40",
@@ -860,8 +860,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5102153,
-    "longitude": -73.6740159
+    "latitude": 45.5083806,
+    "longitude": -73.6763417
   },
   {
     "title": "HIVER | PIERREFONDS | SOCCER | 7 - 10 ans | Dimanche 8h50",
@@ -884,8 +884,8 @@
     "season": "winter",
     "full_address": "4901 rue du Collège, Montréal, QC, H8Y 3T4",
     "trial_link": "https://app.eventnroll.com/fr/billetterie/achat-de-billet/1834/13076",
-    "latitude": 45.5102153,
-    "longitude": -73.6740159
+    "latitude": 45.5083806,
+    "longitude": -73.6763417
   },
   {
     "title": "HIVER | SAINTE-CATHERINE | MULTISPORT | 2 - 4 ans | Dimanche 9h00",
@@ -1712,7 +1712,7 @@
     "schedule": "Wednesday 5:30 PM to 6:10 PM",
     "duration": "from January 13, 2027 to March 10, 2027",
     "age": "2 years and older",
-    "remaining_spots": "5",
+    "remaining_spots": "4",
     "link": "https://www.qidigo.com/u/7SPORTSO/activity/30485/group/491162",
     "location_name": "Greater Gatineau Elementary School - Gatineau - Gymnase",
     "address": {
@@ -1928,7 +1928,7 @@
     "schedule": "Monday 6:10 PM to 6:50 PM",
     "duration": "from January 25, 2027 to March 22, 2027",
     "age": "2 years and older",
-    "remaining_spots": "4",
+    "remaining_spots": "2",
     "link": "https://www.qidigo.com/u/7-Sports-Estrie/activity/30786/group/465042",
     "location_name": "École des Colibris - Cowansville - Gymnase",
     "address": {
